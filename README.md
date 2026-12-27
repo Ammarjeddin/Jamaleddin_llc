@@ -1,5 +1,5 @@
 Privacy Policy for Apps by Jamaleddin LLC
-Last Updated: Nov 07, 2025
+Last Updated: Dec 27, 2026
 
 This Privacy Policy describes how Jamaleddin LLC ("we", "us", or "our") collects, uses, and shares your personal information when you use our mobile applications ("App" or "Apps").
 
@@ -38,7 +38,10 @@ Fix bugs and technical issues
 Provide customer support
 
 Data Storage and Security
-All data collected by our Apps is stored locally on your device unless stated otherwise. We do not store any of your personal information on our servers, and none of your personal data is transmitted over the internet from our Apps.
+All data collected by our Apps is stored locally on your device unless stated otherwise. We do not store any of your personal information on our servers. Zakir can save data in your own iCloud, as described below.
+
+iCloud (Zakir)
+If you are signed in to iCloud, Zakir saves your Tasbih counts, goals, your own zikr and your session history in your private iCloud storage, so you keep them if you reinstall the app or use another device. This data belongs to your Apple Account. We cannot see it. You can turn this off in your device's iCloud settings, and you can delete the data with Reset App in Zakir's settings. Without iCloud, the data stays on your device.
 
 Sharing of Information
 We do not sell, trade, or rent your personal information to third parties. We may share information only in the following circumstances:
